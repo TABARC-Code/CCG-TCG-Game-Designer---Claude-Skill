@@ -8,18 +8,18 @@ Modular CCG, TCG, LCG, deck builder, balance, playtesting, and rules-writing ski
 
 `card-game-designer` is a specialist design skill for building and repairing card game systems. It supports collectible card games, trading card games, living card games, expandable card games, faction card games, deck builders, digital CCGs, draft environments, starter products, expansion sets, and legacy refits.
 
-It is not built to spray out cool cards and call that design. The skill is organised around playable systems: core loops, resource models, turn structures, card anatomy, keyword discipline, faction identity, power curves, rarity design, format health, production constraints, and structured playtesting.
+It is not built to spray out cool cards and call that good game design. The skill is organised around playable systems: core loops, resource models, turn structures, card anatomy, keyword discipline, faction identity, power curves, rarity design, format health, production constraints, and structured playtesting.
 
 The heart of it is simple: a card game should work when real people sit down, shuffle up, misread something, argue over timing, forget a trigger, and still want another game.
 
 ## What it does well
 
-- Designs new CCG, TCG, LCG, and deck builder systems from early concept to testable rulebook
+- Designs new CCG, TCG, LCG, and deck builder systems from early concept to testable rulebook. Still needs guman interaction abd intersection.
 - Audits existing card games for balance problems, dominant strategies, dead cards, bad incentives, and unclear rules
 - Builds faction identities with mechanical strengths, weaknesses, keywords, and expansion space
 - Designs starter decks, booster structures, draft formats, release products, and organised play scaffolds
 - Rewrites rules and card text into clearer modern language
-- Simulates playtest perspectives across beginners, casual players, optimisers, rules lawyers, collectors, draft players, combo players, control players, and accessibility-focused players
+- Simulates playtest perspectives across beginners, casual players, optimisers, rules lawyers, collectors, draft players, combo players, control players, and accessibility-focused players. You still need to get this on s table abd played. it will never beat human stupidity in regards finding ruke exploits.
 - Helps refit legacy card games without gutting the identity that made them worth saving
 - Covers physical production, digital CCG operations, monetisation models, and long-term meta management
 
@@ -58,6 +58,8 @@ The skill uses two operating modes.
 **Ant Colony Mode** handles larger creative and product work. It splits the problem into specialist perspectives such as rules clarity, balance, faction identity, new player experience, competitive health, casual fun, art direction, lore, economy, draft play, and layout.
 
 The result should feel practical, structured, and human. A bit sharp at the edges. Not corporate. Not breathless. Just useful.
+
+Abd yes it sounds weird and odd using ants and slime mold, but it works. Live with it. 
 
 ## Best suited for
 
