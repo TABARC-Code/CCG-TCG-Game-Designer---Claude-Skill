@@ -6,11 +6,11 @@ Author: **TABARC-Code**
 Skill name: `card-game-designer`  
 Version noted in skill metadata: `2.0`
 
-This repository contains a specialist card game design skill. Not the vague sort that throws out a handful of flashy cards and hopes the table forgives it. This is a working design framework for card games as systems: turn structures, card anatomy, resource engines, faction identity, rarity models, playtest loops, organised play, production constraints, and long-term meta health.
+This repository contains a specialist card game design skill. Not hopefully the vague sort that throws out a handful of flashy cards and hopes the table forgives it. This is a working design framework for card games as systems: turn structures, card anatomy, resource engines, faction identity, rarity models, playtest loops, organised play, production constraints, and long-term meta health.
 
-It’s built for designers who need the machinery to hold together.
+It’s built for designers who need the machinery to hold together. and hekp wirj on ideas and get your fabe design up abd playtest running.
 
-A good card game is not just a pile of interesting effects. It is a clockwork argument. Every card asks a question. Every faction answers in its own accent. Every resource system tells the player what kind of tension they’re living inside.
+so a good card game is not just a pile of interesting effects. It is a clockwork argument. Every card asks a question. Every faction answers in its own accent. Every resource system tells the player what kind of tension they’re living inside.
 
 This skill is designed to help with that work.
 
@@ -43,19 +43,22 @@ The skill follows several recurring principles.
 
 ### Playability before ornament
 
-Cards should create decisions, not merely decoration. If a mechanic sounds clever but produces no meaningful choice, it is probably dead weight.
+Cards should create decisions, not merely decoration. If a mechanic sounds clever but produces no meaningful choice, it is probably dead weight. So uts fairly ruthless and kills, if thats hurtful to your clever 
+ruke, tough. Been there. 
+
+Note: it also works on the principles of you are not designing Chess. so the gabe should have clever synergy abd asymmetry.
 
 ### Elegance over bloat
 
-Complexity is allowed. Mud is not. The skill prefers small rules with deep consequences, clean language, tight numbers, and repeatable procedures that survive blind playtesting.
+Complexity is allowed. Mud is not!. The skill prefers small rules with deep consequences, clean language, tight numbers, and repeatable procedures that survive blind playtesting.
 
 ### Asymmetry with discipline
 
-Factions should feel genuinely different. That does not mean every faction gets a gimmick-shaped hat and a private rulebook. Mechanical identity needs boundaries, weaknesses, and pressure points.
+Factions should feel genuinely different. That does not mean every faction gets a shiny gimmick-shaped hat and a private rulebook. Mechanical identity needs boundaries, weaknesses, and pressure points.
 
 ### Balance as a live process
 
-A game is not balanced because one designer stared at it for an afternoon. The skill treats balance as an evidence loop: hypotheses, playtest data, dominant strategy audits, fixes, retests, and version notes.
+A game is not balanced because one designer stared at it for an afternoon. The skill treats balance as basically an evidence loop: hypotheses, playtest data, dominant strategy audits, fixes, retests, and version notes.
 
 ### Expansion space matters
 
